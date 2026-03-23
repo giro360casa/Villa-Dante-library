@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Villa Dante Park – Tour Virtuale</title>
+  <title>Villa Dante – Area Studio</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -27,7 +27,7 @@
     #bg {
       position: fixed;
       inset: 0;
-      background: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1600&q=80') center/cover no-repeat;
+      background: url('https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=1600&q=80') center/cover no-repeat;
       z-index: 0;
       filter: brightness(0.65);
     }
@@ -73,7 +73,7 @@
       width: 68px;
       height: 68px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #c9a96e, #7a5c1e);
+      background: linear-gradient(135deg, #2ecc71, #27ae60);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -266,10 +266,9 @@
 
   <div id="bg"></div>
 
-  <!-- Replace src with your Pano.cool embed URL -->
   <iframe
     id="tour-frame"
-    src="https://pano.cool/@giro360.casa/welcome-point-new"
+    src="https://pano.cool/@giro360.casa/villaDantelibrary"
     allowfullscreen
     allow="xr-spatial-tracking">
   </iframe>
@@ -277,26 +276,24 @@
   <div id="overlay">
     <div class="card">
 
-      <!-- LEFT PANEL -->
       <div class="left">
-        <div class="avatar">🏠</div>
-        <h2>Villa Dante Park</h2>
+        <div class="avatar">📖</div>
+        <h2>Area Studio Villa Dante</h2>
         <p>
-          Benvenuto nel tour virtuale interattivo. Esplora ogni ambiente liberamente e scopri tutti i dettagli della proprietà in modo immersivo.
+          Scopri lo spazio dedicato allo studio e alla cultura all'interno del parco. Un ambiente tranquillo e immerso nel verde per la tua concentrazione.
         </p>
         <div class="contact-icons">
-          <a href="https://wa.me/TUONUMERO" class="icon-btn" title="WhatsApp">💬</a>
-          <a href="tel:+39TUONUMERO" class="icon-btn" title="Telefono">📱</a>
-          <a href="mailto:info@giro360.casa" class="icon-btn" title="Email">✉️</a>
+          <a href="https://wa.me/390901234567" class="icon-btn" title="WhatsApp">💬</a>
+          <a href="tel:+390901234567" class="icon-btn" title="Telefono">📱</a>
+          <a href="mailto:info@comune.messina.it" class="icon-btn" title="Email">✉️</a>
         </div>
       </div>
 
-      <!-- RIGHT PANEL -->
       <div class="right">
 
         <div class="right-top">
-          <h3>Come navigare il tour</h3>
-          <p>Muoviti liberamente all'interno della proprietà usando il mouse, la tastiera o le dita su dispositivi touch.</p>
+          <h3>Esplora l'Area</h3>
+          <p>Visualizza le postazioni, l'illuminazione e i servizi disponibili in questa zona del parco dedicata ai cittadini.</p>
         </div>
 
         <div class="right-bottom">
@@ -336,7 +333,7 @@
             <a href="https://instagram.com/giro360.casa" class="social-btn" target="_blank">
               <span>📸</span> Instagram
             </a>
-            <a href="https://wa.me/TUONUMERO" class="social-btn" target="_blank">
+            <a href="https://wa.me/390901234567" class="social-btn" target="_blank">
               <span>💬</span> WhatsApp
             </a>
             <a href="mailto:info@giro360.casa" class="social-btn">
@@ -349,7 +346,7 @@
         </div>
 
         <button class="start-btn" onclick="dismissOverlay()">
-          Inizia il Tour →
+          Inizia l'esplorazione →
         </button>
 
       </div>
